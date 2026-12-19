@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Apex Foundry Works blog</title>
+    <link>https://apexfoundryworks.com/blog/</link>
+    <atom:link href="https://apexfoundryworks.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>News, app updates, and game-night tips from Apex Foundry Works.</description>
+    <language>en-us</language>
+    <item>
+      <title>Zamboni Race: a party game for the big screen</title>
+      <link>https://apexfoundryworks.com/blog/zamboni-race/</link>
+      <guid isPermaLink="true">https://apexfoundryworks.com/blog/zamboni-race/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0700</pubDate>
+      <description>A party game for a big screen. Everyone steers a numbered Zamboni from their phone while the TV shows the race.</description>
+    </item>
+    <item>
+      <title>BoltForge: print your own bolts, nuts, and washers</title>
+      <link>https://apexfoundryworks.com/blog/boltforge/</link>
+      <guid isPermaLink="true">https://apexfoundryworks.com/blog/boltforge/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0700</pubDate>
+      <description>Pick a bolt, nut, or washer, set the size, see it in 3D, and download a file to print. Free, in your browser.</description>
+    </item>
+    <item>
+      <title>Welcome to Apex Foundry Works</title>
+      <link>https://apexfoundryworks.com/blog/welcome/</link>
+      <guid isPermaLink="true">https://apexfoundryworks.com/blog/welcome/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0700</pubDate>
+      <description>A new home for free card and tile game helpers: Mahjong Hand Finder today, Pinochle and Euchre on the way.</description>
+    </item>
+    <item>
+      <title>Mahjong Hand Finder is live</title>
+      <link>https://apexfoundryworks.com/blog/mahjong-hand-finder/</link>
+      <guid isPermaLink="true">https://apexfoundryworks.com/blog/mahjong-hand-finder/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0700</pubDate>
+      <description>Tap in your tiles and see every hand on the card ranked by how close you are, with help for the Charleston, calling, dead tiles, and joker swaps.</description>
+    </item>
+  </channel>
+</rss>
