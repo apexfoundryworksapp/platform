@@ -547,9 +547,9 @@ body.f-no-dead.f-no-jx .mode{display:none!important}
   <div class="cbar"><button type="button" id="setreset" hidden>Use the card's starting settings</button></div>
   <p class="setgrp">Help and sharing</p>
   <div class="helpgrid">
-    <a class="btn" href="https://apexfoundryworks.com/mahjong/howtouseapp.html" target="_blank" rel="noopener">How to use (video)</a>
-    <a class="btn" href="https://apexfoundryworks.com/mahjong/installapp.html" target="_blank" rel="noopener">How to install (video)</a>
-    <a class="btn" href="https://apexfoundryworks.com/mahjong/flyer.pdf" target="_blank" rel="noopener">Printable flyer (PDF)</a>
+    <a class="btn" href="https://apexfoundryworksapp.github.io/platform/mahjong/howtouseapp.html" target="_blank" rel="noopener">How to use (video)</a>
+    <a class="btn" href="https://apexfoundryworksapp.github.io/platform/mahjong/installapp.html" target="_blank" rel="noopener">How to install (video)</a>
+    <a class="btn" href="https://apexfoundryworksapp.github.io/platform/mahjong/flyer.pdf" target="_blank" rel="noopener">Printable flyer (PDF)</a>
     <button type="button" id="shareapp">Share the app</button>
   </div>
   <p id="sharemsg" class="bmsg" aria-live="polite"></p>
@@ -1102,7 +1102,7 @@ $('newgame').onclick=()=>{if(!hand.length&&!dead.length&&!jx.length&&!store.get(
   $('phint').textContent='New game started. Undo brings back the last game.'};
 const WALL=ORDER.flatMap(t=>Array(maxOf(t)).fill(t));
 /* ---------- share the app (Settings > Help and sharing) ---------- */
-$('shareapp').onclick=async()=>{const url='https://apexfoundryworks.com/mahjong/',m=$('sharemsg');m.textContent='';
+$('shareapp').onclick=async()=>{const url='https://apexfoundryworksapp.github.io/platform/mahjong/',m=$('sharemsg');m.textContent='';
   try{if(navigator.share){await navigator.share({title:'Mahjong Hand Finder',text:'Tap in your mahjong tiles and see the best hands on the card.',url});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);m.textContent='Link copied. Paste it in a message to share the app.'}catch(e){m.textContent='Share this link: '+url}};
 /* ---------- share a hand: a link with the rack (and dead tiles) after # ---------- */
